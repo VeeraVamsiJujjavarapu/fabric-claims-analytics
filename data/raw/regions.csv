@@ -1,0 +1,15 @@
+state_code,state_name,region
+IL,Illinois,Midwest
+IN,Indiana,Midwest
+MI,Michigan,Midwest
+OH,Ohio,Midwest
+WI,Wisconsin,Midwest
+NY,New York,Northeast
+PA,Pennsylvania,Northeast
+NJ,New Jersey,Northeast
+TX,Texas,South
+FL,Florida,South
+GA,Georgia,South
+CA,California,West
+AZ,Arizona,West
+WA,Washington,West
